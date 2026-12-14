@@ -1,0 +1,7 @@
+part_no,name,spec,unit,supplier,annual_qty,currency,aluminium,copper,nickel,polypropylene
+AL-CASE-01,鋁殼,方形電芯外殼 3003 鋁合金,pcs,甲精密,400000,USD,0.7,0.0,0.0,0.0
+CU-FOIL-06,銅箔,6μm 電解銅箔,kg,乙銅箔,60000,USD,0.0,0.8,0.0,0.0
+AL-FOIL-12,鋁箔,12μm 電池級鋁箔,kg,丙鋁業,40000,USD,0.6,0.0,0.0,0.0
+NI-TAB-01,鎳極耳,鍍鎳銅極耳 0.2mm,pcs,丁金屬,800000,USD,0.0,0.4,0.15,0.0
+AL-LAM-153,鋁塑膜,153μm 軟包鋁塑膜,m²,戊新材,150000,USD,0.25,0.0,0.0,0.15
+PP-TRAY-01,PP 托盤,電芯周轉托盤,pcs,己塑膠,20000,USD,0.0,0.0,0.0,0.5
