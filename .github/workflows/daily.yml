@@ -1,0 +1,29 @@
+name: daily-update
+
+on:
+  schedule:
+    - cron: "17 9 * * 1-5"   # 台灣時間平日 17:17（收盤後）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y fonts-noto-cjk
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python fetch.py && python report.py && python europe.py && python quotes.py
+      - name: Commit reports
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add reports
+          git diff --cached --quiet || git commit -m "reports: daily update $(date +%F)"
+          git push
