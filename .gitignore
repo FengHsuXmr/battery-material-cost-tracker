@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+# 原始行情資料不公開散布，執行 fetch.py 於本機產生
+data/*.csv
+!data/parts.csv
+!data/quotes.csv
+reports/dashboard.html
